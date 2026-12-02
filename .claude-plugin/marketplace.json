@@ -1,0 +1,5 @@
+{
+  "name": "ticket-treadmill",
+  "owner": { "name": "amgreenrv" },
+  "plugins": [{ "name": "ticket-treadmill", "source": "./" }]
+}

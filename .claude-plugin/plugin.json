@@ -1,0 +1,6 @@
+{
+  "name": "ticket-treadmill",
+  "version": "0.1.0",
+  "description": "Tracks your tickets at a glance: a pane with one little pet per session and agent: running on a treadmill while it works, waving when it needs you, flexing when it is done.",
+  "types": "./types/index.d.ts"
+}
